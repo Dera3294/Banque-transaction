@@ -1,0 +1,9 @@
+@model BanqueDotNet.Models.DepositAccount
+<h2>Ouvrir un Compte Dépôt</h2>
+<form method="post" action="/api/deposit/open">
+    <label>Solde initial</label>
+    <input type="number" name="Balance" required />
+    <label>Taux d'intérêt</label>
+    <input type="number" step="0.0001" name="InterestRate" required />
+    <input type="submit" value="Ouvrir le compte" />
+</form>

@@ -1,0 +1,13 @@
+@model IEnumerable<BanqueDotNet.Models.DepositAccount>
+<h2>Historique des Comptes Dépôt</h2>
+<table>
+    <tr><th>ID</th><th>Solde</th><th>Taux</th><th>Date</th></tr>
+    @foreach(var acc in Model) {
+        <tr>
+            <td>@acc.AccountId</td>
+            <td>@acc.Balance</td>
+            <td>@acc.InterestRate</td>
+            <td>@acc.CreatedAt</td>
+        </tr>
+    }
+</table>

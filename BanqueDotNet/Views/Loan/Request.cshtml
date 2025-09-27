@@ -1,0 +1,9 @@
+@model BanqueDotNet.Models.Loan
+<h2>Demande de Prêt</h2>
+<form method="post" action="/api/loan/request">
+    <label>Montant:</label>
+    <input type="number" name="Amount" />
+    <label>Taux d'intérêt:</label>
+    <input type="number" step="0.0001" name="InterestRate" />
+    <button type="submit">Demander</button>
+</form>

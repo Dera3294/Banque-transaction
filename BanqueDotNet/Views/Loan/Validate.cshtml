@@ -1,0 +1,7 @@
+@model BanqueDotNet.Models.Loan
+<h2>Validation du Prêt</h2>
+<form method="post" action="/api/loan/validate">
+    <label>ID du prêt</label>
+    <input type="number" name="LoanId" required />
+    <input type="submit" value="Valider le prêt" />
+</form>

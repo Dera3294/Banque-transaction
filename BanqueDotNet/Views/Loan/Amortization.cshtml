@@ -1,0 +1,15 @@
+@model BanqueDotNet.Models.Loan
+<h2>Tableau d'Amortissement</h2>
+<table>
+    <tr><th>Mois</th><th>Montant dû</th><th>Intérêts</th><th>Principal</th><th>Reste à payer</th></tr>
+    @* Boucle sur les échéances du prêt *@
+    @* foreach(var payment in Model.Payments) { *@
+    <tr>
+        <td>@* payment.Month *@</td>
+        <td>@* payment.AmountDue *@</td>
+        <td>@* payment.Interest *@</td>
+        <td>@* payment.Principal *@</td>
+        <td>@* payment.Remaining *@</td>
+    </tr>
+    @* } *@
+</table>
